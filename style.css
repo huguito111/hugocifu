@@ -1,0 +1,14 @@
+figure{
+  width:160px;
+}
+figcaption{
+  text-align:center;
+}
+figure:nth-of-type(2n){
+  clear:right;
+  float:right;
+}
+figure:nth-of-type(2n+1){
+  clear:left;
+  float:left;
+}
